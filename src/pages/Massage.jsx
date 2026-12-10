@@ -8,7 +8,7 @@ export default function Massage() {
     <div className="min-h-screen bg-cream text-charbon font-sans scroll-smooth">
       <Helmet>
         <title>Massage prénatal à La Garenne-Colombes – Louise Durieu | SoLyo</title>
-        <meta name="description" content="Massage bien-être prénatal, postnatal et bébé à La Garenne-Colombes. Louise Durieu, sophrologue et praticienne en massage prénatal. Offre découverte dès octobre 2026." />
+        <meta name="description" content="Massage bien-être prénatal, postnatal et bébé à La Garenne-Colombes. Louise Durieu, sophrologue et praticienne en massage prénatal." />
         <link rel="canonical" href="https://www.solyo.fr/massage" />
       </Helmet>
 
@@ -51,10 +51,10 @@ export default function Massage() {
           </div>
         </section>
 {/* BIENFAITS */}
-<section className="bg-white py-16 px-6">
+<section className="bg-sage py-16 px-6">
   <div className="max-w-5xl mx-auto">
-    <h2 className="text-2xl md:text-3xl font-bold text-terra mb-4 text-center">Les bienfaits du massage prénatal</h2>
-    <p className="text-center text-charbon text-sm mb-10 max-w-2xl mx-auto">
+    <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 text-center">Les bienfaits du massage prénatal</h2>
+    <p className="text-center text-white/90 text-sm mb-10 max-w-2xl mx-auto">
       Le massage prénatal est bien plus qu'un moment de détente — c'est un véritable soin adapté aux besoins spécifiques du corps de la femme enceinte.
     </p>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
@@ -73,16 +73,44 @@ export default function Massage() {
         </div>
       ))}
     </div>
-    <p className="text-center text-xs text-sage mt-8 italic">
+    <p className="text-center text-xs text-white/80 mt-8 italic">
       Le massage prénatal est généralement recommandé à partir du 2ème trimestre. En cas de grossesse pathologique ou de contre-indication médicale, consultez votre médecin ou sage-femme avant la séance.
     </p>
   </div>
 </section>
+{/* BIENFAITS MASSAGE BÉBÉ */}
+<section id="bienfaits-bebe" className="bg-cream py-16 px-6">
+  <div className="max-w-5xl mx-auto">
+    <h2 className="text-2xl md:text-3xl font-bold text-terra mb-4 text-center">Les bienfaits du massage bébé</h2>
+    <p className="text-center text-charbon text-sm mb-10 max-w-2xl mx-auto">
+      Le massage bébé est un moment de douceur et de contact, que vous pouvez ensuite refaire à la maison. Lors de l'atelier, je masse votre bébé, ou je vous guide pour que vous le massiez vous-même.
+    </p>
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
+      {[
+        { emoji: "💞", titre: "Renforcer le lien", texte: "Le toucher, le regard et la voix créent un moment privilégié entre bébé et son parent, et favorisent la confiance mutuelle." },
+        { emoji: "🌙", titre: "Détente et sommeil", texte: "Des gestes lents et enveloppants peuvent aider bébé à se relâcher et à s'apaiser, avant la sieste ou le coucher." },
+        { emoji: "🌿", titre: "Confort de bébé", texte: "Les gestes de massage sur le ventre et le dos aident à accompagner la digestion de bébé et peuvent soulager les gaz et les coliques, pour qu'il se sente plus à l'aise au quotidien." },
+        { emoji: "🤲", titre: "Confiance des parents", texte: "Apprendre les bons gestes, d'abord sur un poupon puis avec bébé, aide à gagner en assurance et à mieux comprendre ses signaux." },
+        { emoji: "🧸", titre: "Éveil du corps", texte: "Le massage invite bébé à découvrir son corps en douceur, à travers le contact et le mouvement." },
+        { emoji: "👨‍👩‍👧", titre: "Une place pour chaque parent", texte: "Un parent, le co-parent ou les deux peuvent participer, pour vivre ce moment ensemble." },
+      ].map((item, i) => (
+        <div key={i} className="bg-white rounded-xl p-5 flex flex-col gap-2">
+          <span className="text-2xl">{item.emoji}</span>
+          <h3 className="text-sm font-semibold text-charbon">{item.titre}</h3>
+          <p className="text-xs text-sage leading-relaxed">{item.texte}</p>
+        </div>
+      ))}
+    </div>
+    <p className="text-center text-xs text-sage mt-8 italic">
+      Atelier ouvert aux bébés de la naissance (cordon ombilical cicatrisé) à 2 ans, lorsque l'enfant est calme et réceptif. Le massage est reporté en cas de fièvre, de gêne ou le jour d'un vaccin, et ne remplace pas un avis médical : pour toute question sur la santé de votre bébé, parlez-en à son pédiatre.
+    </p>
+  </div>
+</section>
         {/* LES 3 MASSAGES */}
-        <section className="bg-sage/10 py-16 px-6">
+        <section className="bg-terra py-16 px-6">
           <div className="max-w-5xl mx-auto">
-            <h2 className="text-2xl md:text-3xl font-bold text-terra mb-4 text-center">Les soins proposés</h2>
-            <p className="text-center text-charbon text-sm mb-10 max-w-2xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 text-center">Les soins proposés</h2>
+            <p className="text-center text-white/90 text-sm mb-10 max-w-2xl mx-auto">
               Trois soins pensés pour accompagner la maternité à chaque étape — du ventre rond jusqu'aux premiers mois avec bébé.
             </p>
 
@@ -91,7 +119,6 @@ export default function Massage() {
               <div className="bg-white rounded-xl shadow-md p-6 flex flex-col border-t-4 border-terra">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-2xl">🤰</span>
-                  <span className="bg-terra text-white text-xs font-semibold px-2 py-1 rounded-full">Disponible dès octobre</span>
                 </div>
                 <h3 className="text-lg font-semibold text-charbon mb-3">Massage prénatal</h3>
                 <p className="text-sage text-sm flex-grow leading-relaxed">
@@ -121,15 +148,14 @@ export default function Massage() {
               <div className="bg-white rounded-xl shadow-md p-6 flex flex-col border-t-4 border-olive">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-2xl">👶</span>
-                  <span className="bg-terra text-white text-xs font-semibold px-2 py-1 rounded-full">Disponible dès octobre</span>
                 </div>
                 <h3 className="text-lg font-semibold text-charbon mb-3">Massage bébé</h3>
                 <p className="text-sage text-sm flex-grow leading-relaxed">
-                  Un soin doux et sécurisant pour votre tout-petit, favorisant l'éveil, le lien d'attachement et le bien-être. Un moment de complicité unique entre vous et votre bébé, guidé par une praticienne formée.
+                  Un atelier doux et sécurisant pour votre tout-petit, favorisant l'éveil, le lien d'attachement et le bien-être. Je masse votre bébé, ou je vous guide pour que vous le massiez vous-même. Un parent, le co-parent ou les deux peuvent y participer.
                 </p>
                 <div className="mt-4 pt-4 border-t border-gray-100">
-                  <p className="text-terra font-bold text-sm">Atelier parent-bébé, tarif sur demande</p>
-                  <p className="text-xs text-sage">De la naissance à 2 ou 3 ans</p>
+                  <p className="text-terra font-bold text-sm">50 € / 30 min</p>
+                  <p className="text-xs text-sage">Atelier parents-bébé · de la naissance (cordon cicatrisé) à 2 ans</p>
                 </div>
               </div>
 
@@ -174,23 +200,23 @@ export default function Massage() {
 </section>
 
         {/* CARTE CADEAU */}
-        <section className="bg-sage/10 py-16 px-6">
+        <section className="bg-sage py-16 px-6">
           <div className="max-w-2xl mx-auto text-center flex flex-col gap-5">
             <span className="text-4xl">🎁</span>
-            <h2 className="text-2xl font-bold text-charbon">Offrir un massage prénatal</h2>
-            <p className="text-sm text-charbon leading-relaxed">
+            <h2 className="text-2xl font-bold text-white">Offrir un massage prénatal</h2>
+            <p className="text-sm text-white/90 leading-relaxed">
               Une idée cadeau douce et originale pour une future maman — à offrir pour une baby shower, une liste de naissance, ou simplement pour lui faire plaisir.
             </p>
             <Link to="/carte-cadeau"
-              className="inline-block bg-terra hover:bg-sage text-white px-8 py-3 rounded-full text-sm transition mx-auto">
+              className="inline-block bg-terra hover:bg-white hover:text-terra text-white px-8 py-3 rounded-full text-sm transition mx-auto">
               Demander une carte cadeau
             </Link>
-            <p className="text-xs text-charbon/60">Je vous recontacte pour finaliser votre commande.</p>
+            <p className="text-xs text-white/70">Je vous recontacte pour finaliser votre commande.</p>
           </div>
         </section>
 
         {/* CONTACT */}
-        <section className="py-16 px-6 bg-white">
+        <section className="py-16 px-6 bg-cream">
           <div className="max-w-xl mx-auto text-center">
             <h2 className="text-2xl font-bold text-terra mb-4">Une question ?</h2>
             <p className="text-sm text-charbon mb-6">N'hésitez pas à me contacter avant de prendre rendez-vous — je serai ravie d'échanger avec vous.</p>
